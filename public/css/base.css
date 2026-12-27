@@ -137,3 +137,34 @@ blockquote p {
   width: 100%;
   margin-bottom: 40px;
 }
+/* ===== 阅读体验优化（整段删除即可还原） ===== */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+/* 正文：控制行宽、加大行距、加深文字 */
+.aside3-content { color: #2b2b2b; }
+#content { max-width: 40em; margin: 0 auto; font-size: 17px; line-height: 1.85; overflow-wrap: break-word; }
+#page-content { max-width: 800px; margin: 0 auto; padding-top: 16px; }
+#content p, #content ul, #content ol, #content blockquote, #content pre { margin-bottom: 1.2em; }
+#content h2 { font-size: 1.4em; line-height: 1.4; margin: 2em 0 .8em; }
+#content h3 { font-size: 1.2em; line-height: 1.4; margin: 1.6em 0 .6em; }
+#content img { max-width: 100%; height: auto; }
+#content table { display: block; overflow-x: auto; }
+#content pre { font-size: 14px; line-height: 1.6; }
+#content blockquote { border-left-color: #9AC0E6; color: #555; }
+#content blockquote p { font-size: 1em; }
+/* 左侧栏：深色分类栏 + 浅色文章列表 */
+.aside1 { background-color: #2f4a63; }
+.aside1 > .nav > li > a:hover { background-color: #3d5d7a; }
+.aside1 > .nav-pills > li.active > a,
+.aside1 > .nav-pills > li.active > a:hover,
+.aside1 > .nav-pills > li.active > a:focus { background-color: #4a7ba7; }
+.aside2 { background-color: #f4f6f8; border-right: 1px solid #e3e7eb; }
+.aside2 .list-group-item-lay { background-color: transparent; color: #333; line-height: 1.6; border-bottom: 1px solid #e3e7eb; }
+.aside2 a.list-group-item-lay:hover,
+.aside2 a.list-group-item-lay:focus { background-color: #e4edf5; color: #1d3a54; }
+
+
+
+
+
