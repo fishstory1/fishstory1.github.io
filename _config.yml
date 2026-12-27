@@ -27,12 +27,18 @@ disqus:
   shortname: anfishstory
 
 # 主题设置，自动激活某个标签
-active: 读书
+active: 学习
 
 # 首页除了最新文章外显示分类
-cates: 
-  - Optimization
-  - LaTeX
+cates: []
+
+# 左侧栏显示顺序
+nav_categories:
+  - 学习
+  - 思考
+  - 项目
+  - 实践
+  - 乐趣
 
 # 中文本地化
 locals:
