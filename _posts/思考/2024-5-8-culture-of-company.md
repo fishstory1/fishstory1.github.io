@@ -1,14 +1,14 @@
 ---
 layout: post
 title: 民营企业的企业文化
-category: 思考
-tags: 思考
+category: 学习
+tags: 学习
 keywords: 
 description: 
 ---
 
 
-
+### 一本书上读到的文章，没有找到电子版，丰富精彩的总结了文化特色，值得全文OCR识别摘录和分享。
 
 
 ### 对民营施工企业的企业文化特点分析
